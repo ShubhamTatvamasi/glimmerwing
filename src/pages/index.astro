@@ -1,0 +1,37 @@
+---
+import Game from '../components/Game.svelte';
+import '../styles/global.css';
+
+const title = 'Glimmerwing Express — A tiny light against the living ink';
+const description = 'A free, mobile-friendly action game. Fly, dash, gather starlight, and make three deliveries through a haunted midnight garden.';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071310" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://shubhamtatvamasi.com/glimmerwing/" />
+    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}/favicon.svg`} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main>
+      <Game client:only="svelte" />
+      <noscript>
+        <div style="padding: 2rem; color: #f4f4df; background: #071310; min-height: 100vh">
+          <h1>Glimmerwing Express</h1>
+          <p>Please enable JavaScript to play this browser game.</p>
+        </div>
+      </noscript>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+@import '@fontsource-variable/space-grotesk';
+
+:root {
+  font-family: 'Space Grotesk Variable', system-ui, sans-serif;
+  color: #f4f4df;
+  background: #071310;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #071310;
+  --cream: #f4f4df;
+  --gold: #ffe99a;
+  --mint: #9ae4c9;
+  --pink: #ff7aa9;
+  --muted: #9aafa4;
+  --panel: rgba(10, 27, 23, 0.92);
+  --line: rgba(185, 231, 203, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--ink);
+}
+
+body {
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible + .switch,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+::selection {
+  color: var(--ink);
+  background: var(--gold);
+}
